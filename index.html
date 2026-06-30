@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Die Geheimnisse des Weltalls</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #050816;
+    color: white;
+}
+
+header {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #111a4d, #35106b);
+    padding: 30px;
+}
+
+h1 {
+    font-size: 48px;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #3b82f6;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+section {
+    padding: 50px 10%;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #111633;
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1;
+    min-width: 220px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #080b20;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌌 Die Geheimnisse des Weltalls</h1>
+    <p>Entdecke Planeten, Sterne und Galaxien</p>
+    <button onclick="document.getElementById('info').scrollIntoView()">
+        Mehr erfahren
+    </button>
+</header>
+
+<section id="info">
+    <h2>🚀 Warum ist der Weltraum interessant?</h2>
+    <p>
+        Das Universum ist riesig und voller Geheimnisse.
+        Wissenschaftler erforschen Sterne, Planeten und neue Galaxien.
+    </p>
+</section>
+
+<section>
+    <h2>🪐 Bekannte Planeten</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌍 Erde</h3>
+            <p>Unser Heimatplanet mit Leben und Wasser.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔴 Mars</h3>
+            <p>Der rote Planet, der für zukünftige Missionen erforscht wird.</p>
+        </div>
+
+        <div class="card">
+            <h3>🪐 Saturn</h3>
+            <p>Bekannt für seine beeindruckenden Ringe.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>✨ Zufälliger Fakt</h2>
+    <p id="fakt">Klicke auf den Button!</p>
+    <button onclick="faktZeigen()">Neuer Fakt</button>
+</section>
+
+<footer>
+    © 2026 Schulprojekt - Die Geheimnisse des Weltalls
+</footer>
+
+<script>
+function faktZeigen() {
+    let fakten = [
+        "Das Licht der Sonne braucht etwa 8 Minuten bis zur Erde.",
+        "Jupiter ist der größte Planet unseres Sonnensystems.",
+        "Im Universum gibt es Milliarden von Galaxien."
+    ];
+
+    let zufall = Math.floor(Math.random() * fakten.length);
+    document.getElementById("fakt").innerHTML = fakten[zufall];
+}
+</script>
+
+</body>
+</html>
